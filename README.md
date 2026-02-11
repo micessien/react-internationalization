@@ -1,43 +1,44 @@
-# React + TypeScript + Vite
+# React Internationalization Example
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project demonstrates internationalization (i18n) in a React app using **i18next** and **react-i18next**. It is built with Vite and TypeScript.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Language switching (English, French, Spanish)
+- Translations stored in JSON files
+- Simple component structure
 
-## React Compiler
+## Project Structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- `src/components/`
+  - `Header.tsx`: Language switcher and header message
+  - `Home.tsx`: Home page content
+- `src/translations/`
+  - `en/global.json`, `fr/global.json`, `es/global.json`: Translation files
+- `src/main.tsx`: i18next setup and React entry point
 
-## Expanding the ESLint configuration
+## Usage
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. **Install dependencies:**
+   ```
+   yarn install
+   ```
+2. **Run the app:**
+   ```
+   yarn dev
+   ```
+3. **Switch languages:** Use the buttons in the header.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Customization
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- Add new languages by creating a folder in `src/translations/` and updating `main.tsx`.
+- Edit translation keys in the JSON files.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
+## Dependencies
+
+- `react`, `react-dom`
+- `i18next`, `react-i18next`
+- `vite`, `typescript`
     },
   },
 ])
@@ -71,3 +72,20 @@ export default defineConfig([
   },
 ])
 ```
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 📧 Contact
+
+For questions or suggestions, feel free to reach out!
+
+---
+
+<div align="center">
+
+**Built with ❤️ for learning and education**
+
+Made with React.js, Typescript, i18next and Vite.
+
+</div>

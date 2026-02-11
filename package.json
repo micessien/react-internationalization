@@ -1,8 +1,11 @@
 {
-  "name": "internationalization",
+  "name": "react-internationalization",
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "author": "Micael Die",
+  "description": "A React application demonstrating internationalization using i18next.",
+  "license": "MIT",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
