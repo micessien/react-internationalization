@@ -8,10 +8,12 @@ import global_fr from "./translations/fr/global.json";
 import global_es from "./translations/es/global.json";
 import i18next from "i18next";
 import { I18nextProvider } from "react-i18next";
+localStorage.setItem("i18nextLng", "en");
+const savedLanguage = localStorage.getItem("i18nextLng") || "en";
 
 i18next.init({
   interpolation: { escapeValue: false },
-  lng: "en",
+  lng: savedLanguage,
   // fallbackLng: "en",
   resources: {
     en: {
